@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <defs>
+    <linearGradient id="airSky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8393a0"/>
+      <stop offset=".55" stop-color="#4f6878"/>
+      <stop offset="1" stop-color="#263d4c"/>
+    </linearGradient>
+    <radialGradient id="sunset">
+      <stop stop-color="#e0b56d" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e0b56d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#airSky)" d="M0 0h1280v800H0z"/>
+  <circle cx="893" cy="268" r="330" fill="url(#sunset)"/>
+  <path fill="#d7d6ca" fill-opacity=".14" d="M0 353c155-64 245-29 399-16 132 12 249-60 387-57 168 5 293 89 494 48v178H0z"/>
+  <path fill="#233746" d="M0 581h1280v219H0z"/>
+  <path fill="#152632" d="m0 650 231-42 206 30 222-37 226 37 184-32 211 44v150H0z"/>
+  <path fill="#121e27" d="m550 394 220-29 77-113 26 2 1 124 189 73-3 17-201-16-100 31-121-26-198 12-10-12 167-62z"/>
+  <path fill="#263e4d" d="m740 365 71-104 22 2 1 121z"/>
+  <path stroke="#d9c18e" stroke-opacity=".46" stroke-width="7" d="M104 694h295m-152-21v42m571-23h276m-136-21v42"/>
+  <path stroke="#dce4e0" stroke-opacity=".25" stroke-width="3" d="m618 391 84-26m-202 57 99-21"/>
+</svg>
